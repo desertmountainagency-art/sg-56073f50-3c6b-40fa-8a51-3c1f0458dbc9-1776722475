@@ -1,9 +1,9 @@
 ---
 title: Daily Reflection
-status: todo
+status: done
 priority: high
 type: feature
-tags: [journal, reflection]
+tags: [journal, reflection, core]
 created_by: agent
 created_at: 2026-04-20T21:00:00Z
 position: 3
