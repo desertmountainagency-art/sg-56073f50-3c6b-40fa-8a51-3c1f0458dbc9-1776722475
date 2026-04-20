@@ -1,6 +1,6 @@
 ---
 title: User Settings
-status: in_progress
+status: done
 priority: medium
 type: feature
 tags: [settings, profile, notifications]
@@ -19,13 +19,13 @@ Requirements:
 - Matches the transcendent minimalism design language
 
 ## Checklist
-- [ ] Create settings page at src/pages/settings/index.tsx
-- [ ] Build settings component with Account and Notifications tabs
-- [ ] Add user_preferences table to database with RLS policies
-- [ ] Create settingsService for profile and preference updates
-- [ ] Add notification preference toggles (email, daily reminders, milestone alerts)
-- [ ] Include profile photo upload capability
-- [ ] Add privacy controls section
+- [x] Create settings page at src/pages/settings/index.tsx
+- [x] Build settings component with Account and Notifications tabs
+- [x] Add user_preferences table to database with RLS policies
+- [x] Create settingsService for profile and preference updates
+- [x] Add notification preference toggles (email, daily reminders, milestone alerts)
+- [x] Include profile photo upload capability
+- [x] Add privacy controls section
 
 ## Acceptance
 - User can update their display name and account details
