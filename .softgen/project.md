@@ -1,9 +1,9 @@
-# Future Self Mentor - Personal Development App
+# Aura - Personal Evolution Journey
 
 ## Vision
-An AI-powered personal development platform where users converse with their future, idealized self. The AI mentor embodies who they aspire to become, offering guidance from "lived experience" of already achieving their goals and overcoming struggles.
+An AI-powered personal development platform where users converse with their future, idealized self. The experience is designed as a serene, sacred space for self-reflection and growth, guiding users to integrate daily lessons and map their evolutionary path.
 
-**Target audience:** Growth-minded individuals seeking personalized guidance, self-reflection, and accountability in their personal development journey.
+**Target audience:** Growth-minded individuals seeking personalized guidance, self-reflection, and accountability in their personal development journey through a lens of transcendent minimalism.
 
 ## Design
 **Color tokens (HSL format):**
@@ -17,11 +17,11 @@ An AI-powered personal development platform where users converse with their futu
 - Headings: Crimson Pro (serif - profound moments)
 - Body: Work Sans (sans - clarity)
 
-**Style direction:** Serene wisdom with aspirational energy. Generous whitespace, subtle shadows for depth, warm palette for comfort.
+**Style direction:** Serene wisdom with aspirational energy. Transcendent minimalism. Generous whitespace, subtle shadows for depth, warm palette for comfort.
 
 ## Features
-- Conversational AI mentor interface (chat)
-- Future self profile/persona definition
-- Reflection journal
-- Goal tracking & progress visualization
-- Session history & insights
+- Welcome to Aura (Onboarding)
+- Mentor Chat
+- Growth Roadmap
+- Daily Reflection
+- Wisdom Library

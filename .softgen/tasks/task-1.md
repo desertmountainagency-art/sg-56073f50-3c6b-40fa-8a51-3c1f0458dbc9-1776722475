@@ -1,5 +1,5 @@
 ---
-title: Chat Interface with AI Mentor
+title: Mentor Chat
 status: done
 priority: urgent
 type: feature
@@ -10,7 +10,7 @@ position: 1
 ---
 
 ## Notes
-Core conversational interface where users interact with their future self AI mentor. Must feel intimate, focused, and distraction-free — like a one-on-one mentoring session.
+The heart of the experience. Your future self offers guidance and asks challenging questions to help you integrate your daily lessons. Must feel intimate, focused, and distraction-free.
 
 ## Checklist
 - [x] Create ChatInterface component with message display and input
