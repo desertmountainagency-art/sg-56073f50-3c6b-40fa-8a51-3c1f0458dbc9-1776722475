@@ -213,6 +213,7 @@ export type Database = {
       milestones: {
         Row: {
           completed: boolean | null
+          completed_at: string | null
           created_at: string | null
           description: string | null
           goal_id: string
@@ -224,6 +225,7 @@ export type Database = {
         }
         Insert: {
           completed?: boolean | null
+          completed_at?: string | null
           created_at?: string | null
           description?: string | null
           goal_id: string
@@ -235,6 +237,7 @@ export type Database = {
         }
         Update: {
           completed?: boolean | null
+          completed_at?: string | null
           created_at?: string | null
           description?: string | null
           goal_id?: string
