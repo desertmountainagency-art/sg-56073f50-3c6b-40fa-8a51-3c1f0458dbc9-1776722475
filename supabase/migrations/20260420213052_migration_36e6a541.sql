@@ -1,0 +1,3 @@
+ALTER TABLE goals ADD COLUMN IF NOT EXISTS completed_at TIMESTAMP WITH TIME ZONE;
+ALTER TABLE goal_progress RENAME COLUMN progress_value TO progress;
+ALTER TABLE goal_insights ADD COLUMN IF NOT EXISTS source TEXT;

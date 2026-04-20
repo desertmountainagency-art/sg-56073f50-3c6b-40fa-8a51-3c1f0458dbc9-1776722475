@@ -134,6 +134,9 @@ export const goalService = {
   },
 
   async updateGoalProgress(goalId: string, progress: number, notes?: string) {
+    const { data: userData } = await supabase.auth.getUser();
+    if (!userData.user) throw new Error("Not authenticated");
+
     // Update the goal progress
     const { error: goalError } = await supabase
       .from("goals")
@@ -157,8 +160,9 @@ export const goalService = {
       .from("goal_progress")
       .insert({
         goal_id: goalId,
+        user_id: userData.user.id,
         progress,
-        notes
+        note: notes
       })
       .select()
       .single();
@@ -250,7 +254,7 @@ export const goalService = {
         goal_id: goalId,
         insight,
         source
-      })
+      } as any)
       .select()
       .single();
 

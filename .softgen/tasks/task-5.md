@@ -1,6 +1,6 @@
 ---
 title: Wisdom Library
-status: todo
+status: done
 priority: medium
 type: feature
 tags: [history, insights, library]
