@@ -7,8 +7,8 @@ import { useRouter } from "next/router";
 export default function App({ Component, pageProps }: AppProps) {
   const router = useRouter();
   
-  // Pages that should not show navigation (like auth pages)
-  const noNavPages = ["/login", "/signup", "/reset-password"];
+  // Pages that should not show navigation
+  const noNavPages = ["/", "/login", "/signup", "/reset-password"];
   const showNav = !noNavPages.includes(router.pathname);
 
   return (

@@ -1,6 +1,6 @@
 ---
 title: Public Landing Page
-status: in_progress
+status: done
 priority: high
 type: feature
 tags: [landing, marketing, public]
@@ -27,13 +27,13 @@ Requirements:
 - Smooth scroll animations
 
 ## Checklist
-- [ ] Update index.tsx with compelling landing page
-- [ ] Create hero section with value proposition
-- [ ] Build features showcase for all five pillars
-- [ ] Add CTA sections with sign up/login links
-- [ ] Include footer with links and branding
-- [ ] Add smooth scroll animations and transitions
-- [ ] Ensure page works without authentication
+- [x] Update index.tsx with compelling landing page
+- [x] Create hero section with value proposition
+- [x] Build features showcase for all five pillars
+- [x] Add CTA sections with sign up/login links
+- [x] Include footer with links and branding
+- [x] Add smooth scroll animations and transitions
+- [x] Ensure page works without authentication
 
 ## Acceptance
 - Visitors can understand Aura's value within 5 seconds
