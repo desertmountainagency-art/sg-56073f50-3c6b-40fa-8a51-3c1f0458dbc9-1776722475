@@ -75,7 +75,8 @@ export const journalService = {
   async createEntry(
     title: string,
     content: string,
-    tagNames: string[]
+    tagNames: string[],
+    type: string = "reflection"
   ): Promise<JournalEntryWithTags> {
     const { data: session } = await supabase.auth.getSession();
     if (!session?.session) throw new Error("Not authenticated");
@@ -85,7 +86,8 @@ export const journalService = {
       .insert({
         user_id: session.session.user.id,
         title,
-        content
+        content,
+        type
       })
       .select()
       .single();
@@ -199,7 +201,19 @@ export const journalService = {
     return data || [];
   },
 
+  async togglePin(id: string, isPinned: boolean): Promise<void> {
+    const { data: session } = await supabase.auth.getSession();
+    if (!session?.session) throw new Error("Not authenticated");
+
+    const { error } = await supabase
+      .from("journal_entries")
+      .update({ is_pinned: isPinned })
+      .eq("id", id);
+
+    if (error) throw error;
+  },
+
   async saveInsightFromChat(content: string, tags: string[] = ["insight"]): Promise<void> {
-    await this.createEntry("Chat Insight", content, tags);
+    await this.createEntry("Chat Insight", content, tags, "insight");
   }
 };
