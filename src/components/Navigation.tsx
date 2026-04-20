@@ -62,10 +62,10 @@ export function Navigation() {
 
   return (
     <>
-      {/* Mobile Header */}
-      <div className="lg:hidden fixed top-0 left-0 right-0 h-16 bg-background/95 backdrop-blur-sm border-b border-border/40 z-50">
+      {/* Mobile Header - Frosted glass effect */}
+      <div className="lg:hidden fixed top-0 left-0 right-0 h-16 frosted-glass z-50">
         <div className="flex items-center justify-between h-full px-4">
-          <Link href="/" className="font-serif text-xl font-semibold text-foreground">
+          <Link href="/" className="font-serif text-xl font-semibold text-primary">
             Aura
           </Link>
           <Button
@@ -87,20 +87,20 @@ export function Navigation() {
         />
       )}
 
-      {/* Mobile Sidebar */}
+      {/* Mobile Sidebar - Frosted glass */}
       <div
         className={cn(
-          "lg:hidden fixed top-16 left-0 bottom-0 w-72 bg-background border-r border-border/40 z-40 transition-transform duration-300",
+          "lg:hidden fixed top-16 left-0 bottom-0 w-72 frosted-glass z-40 transition-transform duration-300",
           mobileOpen ? "translate-x-0" : "-translate-x-full"
         )}
       >
         <div className="flex flex-col h-full">
-          {/* Profile Section */}
-          <div className="p-6 border-b border-border/40">
+          {/* Profile Section - Tonal shift, no border */}
+          <div className="p-6 surface-low">
             <div className="flex items-center gap-3">
-              <Avatar className="h-10 w-10">
+              <Avatar className="h-10 w-10 ring-2 ring-primary/20">
                 <AvatarImage src={profile?.avatar_url || undefined} />
-                <AvatarFallback className="bg-accent/20 text-accent font-medium">
+                <AvatarFallback className="signature-glow text-on-primary-fixed font-medium">
                   {profile?.full_name?.charAt(0) || "A"}
                 </AvatarFallback>
               </Avatar>
@@ -125,8 +125,8 @@ export function Navigation() {
                 className={cn(
                   "flex items-center gap-3 px-4 py-3 rounded-xl transition-all duration-200",
                   isActive(item.href)
-                    ? "bg-primary/10 text-primary font-medium"
-                    : "text-foreground/70 hover:bg-muted hover:text-foreground"
+                    ? "signature-glow text-on-primary-fixed font-medium ambient-shadow"
+                    : "text-foreground/70 hover:bg-surface-high hover:text-foreground"
                 )}
               >
                 <item.icon className="h-5 w-5" />
@@ -135,16 +135,16 @@ export function Navigation() {
             ))}
           </nav>
 
-          {/* Footer Actions */}
-          <div className="p-4 border-t border-border/40 space-y-1">
+          {/* Footer Actions - Tonal shift */}
+          <div className="p-4 surface-low space-y-1">
             <Link
               href="/settings"
               onClick={() => setMobileOpen(false)}
               className={cn(
                 "flex items-center gap-3 px-4 py-3 rounded-xl transition-all duration-200",
                 isActive("/settings")
-                  ? "bg-primary/10 text-primary font-medium"
-                  : "text-foreground/70 hover:bg-muted hover:text-foreground"
+                  ? "signature-glow text-on-primary-fixed font-medium ambient-shadow"
+                  : "text-foreground/70 hover:bg-surface-high hover:text-foreground"
               )}
             >
               <Settings className="h-5 w-5" />
@@ -152,7 +152,7 @@ export function Navigation() {
             </Link>
             <button
               onClick={handleSignOut}
-              className="w-full flex items-center gap-3 px-4 py-3 rounded-xl text-foreground/70 hover:bg-muted hover:text-foreground transition-all duration-200"
+              className="w-full flex items-center gap-3 px-4 py-3 rounded-xl text-foreground/70 hover:bg-surface-high hover:text-foreground transition-all duration-200"
             >
               <LogOut className="h-5 w-5" />
               <span>Sign Out</span>
@@ -161,22 +161,22 @@ export function Navigation() {
         </div>
       </div>
 
-      {/* Desktop Sidebar */}
-      <div className="hidden lg:flex lg:fixed lg:inset-y-0 lg:left-0 lg:w-72 lg:flex-col lg:border-r lg:border-border/40 lg:bg-background">
+      {/* Desktop Sidebar - Ghost border, no solid border */}
+      <div className="hidden lg:flex lg:fixed lg:inset-y-0 lg:left-0 lg:w-72 lg:flex-col ghost-border lg:bg-surface-low">
         <div className="flex flex-col h-full">
           {/* Logo */}
-          <div className="flex items-center h-16 px-6 border-b border-border/40">
-            <Link href="/" className="font-serif text-2xl font-semibold text-foreground">
+          <div className="flex items-center h-16 px-6">
+            <Link href="/" className="font-serif text-2xl font-semibold text-primary">
               Aura
             </Link>
           </div>
 
-          {/* Profile Section */}
-          <div className="p-6 border-b border-border/40">
+          {/* Profile Section - Tonal shift separator */}
+          <div className="p-6 surface-high">
             <div className="flex items-center gap-3">
-              <Avatar className="h-12 w-12">
+              <Avatar className="h-12 w-12 ring-2 ring-primary/20">
                 <AvatarImage src={profile?.avatar_url || undefined} />
-                <AvatarFallback className="bg-accent/20 text-accent font-medium text-lg">
+                <AvatarFallback className="signature-glow text-on-primary-fixed font-medium text-lg">
                   {profile?.full_name?.charAt(0) || "A"}
                 </AvatarFallback>
               </Avatar>
@@ -200,8 +200,8 @@ export function Navigation() {
                 className={cn(
                   "flex items-center gap-3 px-4 py-3 rounded-xl transition-all duration-200",
                   isActive(item.href)
-                    ? "bg-primary/10 text-primary font-medium shadow-sm"
-                    : "text-foreground/70 hover:bg-muted hover:text-foreground"
+                    ? "signature-glow text-on-primary-fixed font-medium ambient-shadow"
+                    : "text-foreground/70 hover:bg-surface-high hover:text-foreground"
                 )}
               >
                 <item.icon className="h-5 w-5" />
@@ -210,15 +210,15 @@ export function Navigation() {
             ))}
           </nav>
 
-          {/* Footer Actions */}
-          <div className="p-4 border-t border-border/40 space-y-1">
+          {/* Footer Actions - Tonal shift */}
+          <div className="p-4 surface-high space-y-1">
             <Link
               href="/settings"
               className={cn(
                 "flex items-center gap-3 px-4 py-3 rounded-xl transition-all duration-200",
                 isActive("/settings")
-                  ? "bg-primary/10 text-primary font-medium shadow-sm"
-                  : "text-foreground/70 hover:bg-muted hover:text-foreground"
+                  ? "signature-glow text-on-primary-fixed font-medium ambient-shadow"
+                  : "text-foreground/70 hover:bg-surface-high hover:text-foreground"
               )}
             >
               <Settings className="h-5 w-5" />
@@ -226,7 +226,7 @@ export function Navigation() {
             </Link>
             <button
               onClick={handleSignOut}
-              className="w-full flex items-center gap-3 px-4 py-3 rounded-xl text-foreground/70 hover:bg-muted hover:text-foreground transition-all duration-200"
+              className="w-full flex items-center gap-3 px-4 py-3 rounded-xl text-foreground/70 hover:bg-surface-high hover:text-foreground transition-all duration-200"
             >
               <LogOut className="h-5 w-5" />
               <span>Sign Out</span>

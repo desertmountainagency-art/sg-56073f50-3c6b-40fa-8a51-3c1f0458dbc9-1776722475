@@ -6,18 +6,22 @@ An AI-powered personal development platform where users converse with their futu
 **Target audience:** Growth-minded individuals seeking personalized guidance, self-reflection, and accountability in their personal development journey through a lens of transcendent minimalism.
 
 ## Design
+**The Creative North Star: "The Digital Sanctuary"**
+
 **Color tokens (HSL format):**
-- `--primary: 243 75% 35%` (deep indigo - wisdom)
-- `--background: 40 40% 97%` (warm off-white)
-- `--foreground: 243 30% 15%` (deep blue-gray)
-- `--accent: 38 90% 60%` (soft amber - aspiration)
-- `--muted: 220 15% 92%` (light blue-gray)
+- `--primary: 260 100% 88%` (dusk purple - spiritual clarity)
+- `--background: 222 20% 5%` (deep midnight foundation)
+- `--foreground: 270 20% 95%` (light text)
+- `--secondary: 90 25% 70%` (sage green - grounding)
+- `--tertiary: 30 100% 82%` (warm amber - energy)
+- `--accent: 30 100% 82%` (matches tertiary)
+- Surface hierarchy: `surface-container-low`, `surface`, `surface-container-high`, `surface-container-highest`
 
 **Typography:**
-- Headings: Crimson Pro (serif - profound moments)
-- Body: Work Sans (sans - clarity)
+- Headings: Noto Serif (wisdom voices - profound moments)
+- Body: Manrope (clear guides - functional clarity)
 
-**Style direction:** Serene wisdom with aspirational energy. Transcendent minimalism. Generous whitespace, subtle shadows for depth, warm palette for comfort.
+**Style direction:** Transcendent Minimalism. Dark ethereal foundation with light-emissive accents. NO solid borders - use tonal shifts, frosted glass effects, and ghost borders. Signature gradient CTAs. Ambient shadows (soft glow, not harsh cut-out). Aura glows in background. Wide editorial margins. Extreme typographic contrast. Micro-animations with rising sensation.
 
 ## Features
 - Welcome to Aura (Onboarding)

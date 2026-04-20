@@ -80,8 +80,8 @@ export default function LandingPage() {
         {/* Hero Section */}
         <section className="relative min-h-screen flex items-center justify-center px-4 py-20">
           <div className={`text-center space-y-12 max-w-4xl transition-all duration-1000 ${mounted ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
-            <div className="inline-flex items-center justify-center w-28 h-28 rounded-full bg-gradient-to-br from-primary to-tertiary mb-8 ambient-shadow">
-              <Sparkles className="w-14 h-14 text-background" />
+            <div className="inline-flex items-center justify-center w-28 h-28 rounded-full signature-glow mb-8 ambient-shadow">
+              <Sparkles className="w-14 h-14 text-on-primary-fixed" />
             </div>
             
             <div className="space-y-6">
@@ -100,7 +100,7 @@ export default function LandingPage() {
               <Link href="/signup">
                 <Button
                   size="lg"
-                  className="gap-3 rounded-full px-12 py-8 text-lg bg-gradient-to-r from-primary to-primary-container hover:opacity-90 ambient-shadow"
+                  className="gap-3 rounded-full px-12 py-8 text-lg signature-glow text-on-primary-fixed font-semibold ambient-shadow hover:brightness-110 transition-all"
                 >
                   Begin Your Journey
                   <ArrowRight className="w-5 h-5" />
@@ -110,7 +110,7 @@ export default function LandingPage() {
                 <Button
                   size="lg"
                   variant="outline"
-                  className="gap-3 rounded-full px-12 py-8 text-lg border-2 hover:bg-primary/5"
+                  className="gap-3 rounded-full px-12 py-8 text-lg ghost-border hover:bg-primary/5 transition-all"
                 >
                   Sign In
                 </Button>
@@ -137,7 +137,7 @@ export default function LandingPage() {
                 return (
                   <Card 
                     key={index}
-                    className={`border-none shadow-lg hover:shadow-xl transition-all duration-500 ${mounted ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+                    className={`ghost-border bg-surface-high ambient-shadow hover:bg-surface-highest transition-all duration-500 ${mounted ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
                     style={{ transitionDelay: `${index * 100}ms` }}
                   >
                     <CardContent className="p-8 space-y-4">
@@ -159,7 +159,7 @@ export default function LandingPage() {
         </section>
 
         {/* Benefits Section */}
-        <section className="py-24 px-4 bg-muted/30">
+        <section className="py-24 px-4">
           <div className="max-w-4xl mx-auto">
             <div className="text-center mb-16 space-y-4">
               <h2 className="text-4xl md:text-5xl font-serif text-primary">
@@ -174,7 +174,7 @@ export default function LandingPage() {
               {benefits.map((benefit, index) => (
                 <div 
                   key={index}
-                  className={`flex items-start gap-4 p-6 rounded-2xl bg-background shadow-sm transition-all duration-500 ${mounted ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-8'}`}
+                  className={`flex items-start gap-4 p-6 rounded-2xl surface-high ambient-shadow transition-all duration-500 ${mounted ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-8'}`}
                   style={{ transitionDelay: `${index * 100}ms` }}
                 >
                   <div className="flex-shrink-0 w-8 h-8 rounded-full bg-gradient-to-br from-accent to-accent/80 flex items-center justify-center">
@@ -192,8 +192,8 @@ export default function LandingPage() {
         {/* Final CTA Section */}
         <section className="py-24 px-4">
           <div className="max-w-4xl mx-auto text-center space-y-8">
-            <div className="inline-flex items-center justify-center w-20 h-20 rounded-full bg-gradient-to-br from-primary via-accent to-tertiary ambient-shadow mb-4">
-              <Heart className="w-10 h-10 text-background" />
+            <div className="inline-flex items-center justify-center w-20 h-20 rounded-full signature-glow ambient-shadow mb-4">
+              <Heart className="w-10 h-10 text-on-primary-fixed" />
             </div>
             <h2 className="text-4xl md:text-5xl font-serif text-primary">
               Ready to Begin?
@@ -204,7 +204,7 @@ export default function LandingPage() {
             <Link href="/signup">
               <Button
                 size="lg"
-                className="gap-3 rounded-full px-12 py-8 text-lg bg-gradient-to-r from-primary to-primary-container hover:opacity-90 ambient-shadow"
+                className="gap-3 rounded-full px-12 py-8 text-lg signature-glow text-on-primary-fixed font-semibold ambient-shadow hover:brightness-110 transition-all"
               >
                 Start Your Journey
                 <ArrowRight className="w-5 h-5" />
@@ -213,14 +213,14 @@ export default function LandingPage() {
           </div>
         </section>
 
-        {/* Footer */}
-        <footer className="py-12 px-4 border-t border-border/50">
+        {/* Footer - No solid borders, tonal shift */}
+        <footer className="py-12 px-4 surface-low">
           <div className="max-w-7xl mx-auto">
             <div className="grid md:grid-cols-3 gap-8 mb-8">
               <div className="space-y-4">
                 <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-full bg-gradient-to-br from-primary to-tertiary flex items-center justify-center">
-                    <Sparkles className="w-6 h-6 text-background" />
+                  <div className="w-10 h-10 rounded-full signature-glow flex items-center justify-center">
+                    <Sparkles className="w-6 h-6 text-on-primary-fixed" />
                   </div>
                   <span className="text-2xl font-serif text-primary">Aura</span>
                 </div>
@@ -250,7 +250,7 @@ export default function LandingPage() {
               </div>
             </div>
             
-            <div className="pt-8 border-t border-border/50 text-center text-muted-foreground">
+            <div className="pt-8 text-center text-muted-foreground">
               <p>&copy; {new Date().getFullYear()} Aura. A sacred space for personal evolution.</p>
             </div>
           </div>
